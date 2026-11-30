@@ -11,3 +11,10 @@ Live at https://perkful.app
 - ## Contributing
 
 - Found an offer or spotted something out of date? Open an issue with the official link and the terms you saw.
+
+
+## How offers are verified
+
+- Every offer is checked on the company's own official site before it is published.
+- - Only the clean official URL is published, no promo-code or tracking links that are not official.
+  - - Expired offers are removed, not left up.
